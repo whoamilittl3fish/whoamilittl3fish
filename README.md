@@ -44,4 +44,4 @@ Bilingual (EN/VI) posts on things I've actually had to figure out.
 
 - **Portfolio** — [zoskisk.com](https://zoskisk.com)
 - **GitHub** — [github.com/whoamilittl3fish](https://github.com/whoamilittl3fish)
-- **Email** — khoa.ngovoviet@gmail.com
+- **Email** — contact@zoskisk.com
