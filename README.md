@@ -1,6 +1,6 @@
 # Viet Khoa / ZSK
 
-Vietnamese software engineer. I build for the web and occasionally break my homelab at 2am. I majored in information security and now work as a web developer — but I also self-host, run everything on my own iron, and learn by doing. Not just apps: infrastructure, tooling, whatever's interesting.
+Vietnamese software engineer. I build for the web and occasionally break my homelab at 2am. I majored in information security and now work as a web developer, but I also self-host, run everything on my own iron, and learn by doing. Not just apps: infrastructure, tooling, whatever's interesting.
 
 
 ### stack
