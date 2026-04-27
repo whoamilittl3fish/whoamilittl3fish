@@ -10,7 +10,7 @@ Vietnamese software engineer. I build for the web and occasionally break my home
 
 ### self-hosted stack
 
-Running on my own VPS — because managed services are for people who sleep well at night.
+Running on my own VPS, because managed services are for people who sleep well at night.
 
 - **[netbird.zoskisk.com](https://netbird.zoskisk.com)** — WireGuard-based mesh VPN via Netbird
 - **Traefik** — reverse proxy routing it all together
