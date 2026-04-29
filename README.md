@@ -16,7 +16,9 @@ Running on my own VPS, because managed services are for people who sleep well at
 - **Traefik** — reverse proxy routing it all together
 - **AdGuard Home** — DNS + ad/tracker blocking at the network level
 - **[auth.zoskisk.com](https://auth.zoskisk.com)** — Keycloak for identity and auth (SSO, OIDC)
-Note: some time this will be down cause my VPS is too weak, and right now I host my website manga on my VPS:
+
+#### Note: some time this will be down cause my VPS is too weak, and right now I host my website manga on my VPS:
+
 - **[https://truyentranh.zoskisk.com](https://truyentranh.zoskisk.com)**: Manga page with multi user, cache CDN, database, optimizer, JSX.
 
 ### projects
