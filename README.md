@@ -23,9 +23,9 @@ Running on my own VPS, because managed services are for people who sleep well at
 
 ### projects
 
-**[Little World Portfolio](https://zoskisk.com)** ([source](https://github.com/whoamilittl3fish/portfolio)) — personal homepage with blogs and projects. `Astro` `HTML/CSS/JS` `Docker`
+**[Little World Portfolio](https://zoskisk.com)** ([source](https://github.com/z0skisk/portfolio)) — personal homepage with blogs and projects. `Astro` `HTML/CSS/JS` `Docker`
 
-**[Pawnshop Management App](https://github.com/whoamilittl3fish/QuanLyHopDong)** — pawnshop contract management software written in Vietnamese for a real business. `C#` `SQLite` `.NET Framework` `Windows Forms`
+**[Pawnshop Management App](https://github.com/z0skisk/QuanLyHopDong)** — pawnshop contract management software written in Vietnamese for a real business. `C#` `SQLite` `.NET Framework` `Windows Forms`
 
 
 ### writing
@@ -46,5 +46,5 @@ Bilingual (EN/VI) posts on things I've actually had to figure out.
 ### find me
 
 - **Portfolio** — [zoskisk.com](https://zoskisk.com)
-- **GitHub** — [github.com/whoamilittl3fish](https://github.com/whoamilittl3fish)
+- **GitHub** — [github.com/z0skisk](https://github.com/z0skisk)
 - **Email** — contact@zoskisk.com
